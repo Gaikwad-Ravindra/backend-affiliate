@@ -1,0 +1,3 @@
+com\affiliate\backend\BackendApplication.class
+com\affiliate\backend\controller\DealController.class
+com\affiliate\backend\service\CategoryService.class
